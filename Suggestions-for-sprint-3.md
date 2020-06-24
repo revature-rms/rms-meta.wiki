@@ -1,7 +1,7 @@
 
 ```
 rms-campus-service & rms-employee-service:
-   - An endpoint to access the history of campuses, buildings, rooms, etc.
+   - Endpoints to access the history of campuses, buildings, rooms, etc.
       - [GET] getCampusHistory(int campusId)
       - [GET] getBuildingHistory(int buildingId)
       - [GET] getRoomHistory(int buildingID)
