@@ -18,6 +18,7 @@ rms-campus-service & rms-employee-service:
      bug fixing to go with that.
    - [UI] Update/Delete aren't implemented, but material tables allows for
      some good ways to implement that. 
+
 Things that were outside the scope of our sprint:
    - batch service - (Sprint 2 Recommends to make this addition first as 
                       trainers do not have much data at the moment)
